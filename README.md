@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi! 👋 I'm Shubham
 
-<!--
-**shubhamgyawali7/shubhamgyawali7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Full-stack Web developer with a strong interest in backend development. My journey involves delving into the world of tech and exploring new ideas.
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 I'm currently pursuing my Bachelor's in CSIT at Butwal Multiple Campus.
+- 💻 Driving meaningful change by developing scalable projects with modern tech stacks.
+
+## Tech Stack
+
+[![MySkills](https://skillicons.dev/icons?i=js,html,css,react,redux,tailwindcss,nodejs,express,mongodb,photoshop,figma,git,github)](https://skillicons.dev)
+
+## 📬 How to reach me
+📧 [shubhamgyawali2061@gmail.com](mailto:shubhamgyawali2061@gmail.com)
+
+Thanks for stopping by! Let's connect and explore the fascinating world of technology together. 🚀
