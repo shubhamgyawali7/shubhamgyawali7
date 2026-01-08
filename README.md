@@ -9,7 +9,7 @@ I am a Full-stack Web developer with a strong interest in backend development. M
 
 ## Tech Stack
 
-[![MySkills](https://skillicons.dev/icons?i=js,html,css,react,redux,tailwindcss,nodejs,express,mongodb,photoshop,figma,git,github)](https://skillicons.dev)
+[![MySkills](https://skillicons.dev/icons?i=js,html,css,react,redux,tailwindcss,nodejs,express,mongodb,nextjs,photoshop,figma,git,github)](https://skillicons.dev)
 
 ## 📬 How to reach me
 📧 [shubhamgyawali2061@gmail.com](mailto:shubhamgyawali2061@gmail.com)
